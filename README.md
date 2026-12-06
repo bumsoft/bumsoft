@@ -5,7 +5,7 @@
 ## 🧑‍💻 Background
 
 > - **한양대학교 ERICA 컴퓨터학부** (2021 ~ 현재)  
-> - **SW 마에스트로 17기** (2026.03.25 ~ 현재)
+> - **AI·SW 마에스트로 17기** (2026.04 ~ 2026.11)
 > - **Reference**
 >   - 📝 Blog: [bumsoft.tistory.com](https://bumsoft.tistory.com/)
 
@@ -14,8 +14,8 @@
 > - **Backend**: Spring Boot
 > - **AI**: LangChain, LangGraph
 > - **Infra**: AWS, Docker, Nginx, Kubernetes
-> - **DB**: MySQL, Redis
-> - **Collab**: Git, GitHub
+> - **DB**: MySQL, PostgreSQL, Redis
+> - **Collab**: Git, GitHub, Jira, Notion
 
 ## 📬 Contact
 > - Email: shjb07015@gmail.com
