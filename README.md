@@ -17,34 +17,21 @@
 > - **DB**: MySQL, PostgreSQL, Redis
 > - **Collab**: Git, GitHub, Jira, Notion
 
-## 📬 Contact
-> - Email: shjb07015@gmail.com
-
 ## 🌐 Open Source Contributions
-
-### ✅ Merged
 
 | 프로젝트                                              | 기여 내용                   | PR                                                |
 | ------------------------------------------------- | ----------------------- | ------------------------------------------------- |
 | [Q00/ouroboros](https://github.com/Q00/ouroboros) | docs(claude-code): clarify Pro and Max plan support in runtime guide | [#460](https://github.com/Q00/ouroboros/pull/460) |
 
-### 🔄 Open PRs
-
-| 프로젝트                                                                      | 기여 내용                                                 | PR                                                                |
-| ------------------------------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | feat(memory): trigger background review at session boundaries | [#31609](https://github.com/NousResearch/hermes-agent/pull/31609) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | fix(gateway): use target user's hermes_home in system unit PATH generation | [#40704](https://github.com/NousResearch/hermes-agent/pull/40704) |
-
-
 ## 🚀 Activities
 
 | 활동 | 역할 | 기간 | 핵심 기여 |
 |------|------|------|-----------|
-| 알고리즘 학회 0&1 | 멘토 | 2024.03 ~ 2024.12 | 스터디 운영 |
+| 알고리즘 학회 0&1 | 멘토 | 2024.03 ~ 2024.12 | C언어 스터디 운영 |
 | Critical System Lab | 학부연구생 | 2025.01 ~ 2025.06 | 웹 보안 논문 세미나 진행 |
-| 창업동아리 | 개발팀장 | 2025.01 ~ 2026.06 | **공인중개사 CRM APT Note** 플랫폼 개발 |
+| 창업동아리 | 개발팀장 | 2025.01 ~ 2026.06 | **공인중개사 CRM, APT Note** 플랫폼 개발 |
 | pingpongmate | 개발/운영 | 2025.03 ~ 09 | 대학생 탁구 대회 플랫폼 개발 및 운영<br>[SNS](https://www.instagram.com/2030_utt/) · [Service](https://pingpongmate.com) |
-| SW 마에스트로 | 연수생 | 2026.03 ~ 2026.11 | AI Agent & Kubernetes 기반 **배포 자동화 플랫폼 Olim** 개발 및 운영 <br>[SNS](https://www.instagram.com/olim_dev/) · [Service](https://olim.dev) |
+| SW 마에스트로 | 연수생 | 2026.04 ~ 2026.11 | AI Agent & Kubernetes 기반 **배포 자동화 플랫폼, Olim** 개발 및 운영 <br>[SNS](https://www.instagram.com/olim_dev/) · [Service](https://olim.dev) |
 
 ## 🏆 Awards
 
