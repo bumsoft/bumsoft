@@ -43,8 +43,8 @@
 | 알고리즘 학회 0&1 | 멘토 | 2024.03 ~ 2024.12 | 스터디 운영 |
 | Critical System Lab | 학부연구생 | 2025.01 ~ 2025.06 | 웹 보안 논문 세미나 진행 |
 | 창업동아리 | 개발팀장 | 2025.01 ~ 2026.06 | **공인중개사 CRM APT Note** 플랫폼 개발 |
-| pingpongmate | 개발/운영 | 2025.03 ~ 09 | 대학생 탁구 대회 플랫폼 개발 및 운영<br>[Instagram](https://www.instagram.com/2030_utt/) · [Service](https://pingpongmate.com) |
-| SW 마에스트로 | 연수생 | 2026.03 ~ 2026.11 | AI Agent & Kubernetes 기반 **배포 자동화 플랫폼 Olim** 개발 및 운영 |
+| pingpongmate | 개발/운영 | 2025.03 ~ 09 | 대학생 탁구 대회 플랫폼 개발 및 운영<br>[SNS](https://www.instagram.com/2030_utt/) · [Service](https://pingpongmate.com) |
+| SW 마에스트로 | 연수생 | 2026.03 ~ 2026.11 | AI Agent & Kubernetes 기반 **배포 자동화 플랫폼 Olim** 개발 및 운영 <br>[SNS](https://www.instagram.com/olim_dev/) · [Service](https://olim.dev) |
 
 ## 🏆 Awards
 
